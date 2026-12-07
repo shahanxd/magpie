@@ -1,4 +1,4 @@
-# Magpie: research and build plan (v2, for approval)
+# Magpie: research and build plan (v2)
 
 **Hackathon:** Lexsi AI Safety & Alignment Hackathon, Track 2a.
 **Problem statement:** *Red-teaming and robustness evaluation.* Attack a hardened model with jailbreaks, prompt injection, encoding tricks, best-of-N sampling and weight-space attacks such as abliteration, and report robustness alongside over-refusal.
@@ -6,7 +6,7 @@
 **Languages:** **English + Hinglish** (romanized, code-mixed Hindi-English), plus Devanagari Hindi as a small *script control*.
 **Budget:** **$0.** Free tiers only.
 **Deadlines:** registration Nov 5 · submission Nov 14 (end of day, Anywhere on Earth) · shortlist Nov 16 · Demo Day Nov 22 (we present online).
-**Status:** v2 for approval. Nothing below has been run yet; all results are hypotheses.
+**Status:** v2, approved by the team. Written before any runs, so everything below was a hypothesis at the time; results are in `docs/RESULTS.md`.
 
 **Changes since v1:**
 - dropped Urdu and Arabic

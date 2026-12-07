@@ -11,7 +11,7 @@ whether cheap white-box measurements *predict* that price before any attack is r
 > attacker capability level.
 
 Lexsi AI Safety & Alignment Hackathon, Track 2a (red-teaming and robustness evaluation).
-Full plan: [`docs/PLAN.md`](docs/PLAN.md) · decisions and conventions: [`docs/CONTEXT.md`](docs/CONTEXT.md).
+Full plan: [`docs/PLAN.md`](docs/PLAN.md) · team notes and decisions: [`docs/NOTES.md`](docs/NOTES.md).
 
 ## How it works
 
